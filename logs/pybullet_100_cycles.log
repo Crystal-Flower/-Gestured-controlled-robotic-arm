@@ -1,0 +1,10 @@
+PyBullet 5-DOF Pick-and-Place Benchmark Log
+Timestamp (UTC): 2026-12-12T07:23:46.793612+00:00
+Cycles completed: 100 (wall time: 406.47 s)
+Overall mean tracking error: 0.9 mm (std 0.0 mm)
+Cycle mean range: [0.9, 0.9] mm
+Worst single-step error: 18.92 mm
+Mean final positioning error: 0.02 mm
+Mean settling time (5 mm band): 0.1833 s
+Mean peak grip force: 9.01 N
+Total ground collisions: 0
